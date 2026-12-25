@@ -1,0 +1,1653 @@
+[
+  {
+    "id": 1,
+    "level": 1,
+    "topic": "Introduction to GST",
+    "difficulty": "Basic",
+    "question": "Which date was GST implemented in India?",
+    "options": [
+      "1st January 2017",
+      "1st July 2017",
+      "1st April 2015",
+      "15th August 2016"
+    ]
+  },
+  {
+    "id": 2,
+    "level": 1,
+    "topic": "Introduction to GST",
+    "difficulty": "Basic",
+    "question": "GST stands for:",
+    "options": [
+      "General State Tax",
+      "Goods and Sales Tax",
+      "Goods and Services Tax",
+      "Government Services Tax"
+    ]
+  },
+  {
+    "id": 3,
+    "level": 1,
+    "topic": "Introduction to GST",
+    "difficulty": "Basic",
+    "question": "Which Constitutional Amendment introduced GST in India?",
+    "options": [
+      "90th Amendment",
+      "101st Amendment",
+      "122nd Amendment",
+      "80th Amendment"
+    ]
+  },
+  {
+    "id": 4,
+    "level": 1,
+    "topic": "Introduction to GST",
+    "difficulty": "Basic",
+    "question": "GST is a:",
+    "options": [
+      "Origin-based tax",
+      "Destination-based tax",
+      "Production-based tax",
+      "Wealth-based tax"
+    ]
+  },
+  {
+    "id": 5,
+    "level": 1,
+    "topic": "Introduction to GST",
+    "difficulty": "Basic",
+    "question": "Who is the Chairman of the GST Council?",
+    "options": [
+      "Prime Minister of India",
+      "RBI Governor",
+      "Union Finance Minister",
+      "President of India"
+    ]
+  },
+  {
+    "id": 6,
+    "level": 1,
+    "topic": "Introduction to GST",
+    "difficulty": "Basic",
+    "question": "Which of the following is NOT subsumed under GST?",
+    "options": [
+      "Service Tax",
+      "Excise Duty",
+      "Income Tax",
+      "Value Added Tax (VAT)"
+    ]
+  },
+  {
+    "id": 7,
+    "level": 1,
+    "topic": "Introduction to GST",
+    "difficulty": "Intermediate",
+    "question": "Which article empowers the Parliament and State Legislatures to make laws on GST?",
+    "options": [
+      "Article 246",
+      "Article 279A",
+      "Article 245",
+      "Article 246A"
+    ]
+  },
+  {
+    "id": 8,
+    "level": 1,
+    "topic": "Introduction to GST",
+    "difficulty": "Basic",
+    "question": "“Input tax credit” under GST means:",
+    "options": [
+      "Paying tax in advance",
+      "Getting a credit for tax paid on inputs",
+      "Deducting income tax from GST",
+      "Tax collected at source"
+    ]
+  },
+  {
+    "id": 9,
+    "level": 1,
+    "topic": "Introduction to GST",
+    "difficulty": "Basic",
+    "question": "Which of these sectors is currently excluded from GST?",
+    "options": [
+      "Textile",
+      "Petroleum",
+      "Automobiles",
+      "Banking"
+    ]
+  },
+  {
+    "id": 10,
+    "level": 1,
+    "topic": "Introduction to GST",
+    "difficulty": "Basic",
+    "question": "The main rationale behind introducing GST was to:",
+    "options": [
+      "Increase taxes on luxury goods",
+      "Eliminate direct taxes",
+      "Remove cascading effect of taxes and unify the market",
+      "Nationalize all businesses"
+    ]
+  },
+  {
+    "id": 11,
+    "level": 2,
+    "topic": "Introduction to GST",
+    "difficulty": "Basic",
+    "question": "GST is primarily a type of:",
+    "options": [
+      "Direct tax",
+      "Indirect tax",
+      "Wealth tax",
+      "Income tax"
+    ]
+  },
+  {
+    "id": 12,
+    "level": 2,
+    "topic": "Introduction to GST",
+    "difficulty": "Basic",
+    "question": "GST is destination-based because tax is linked to:",
+    "options": [
+      "The number of employees only",
+      "Where the supplier lives",
+      "The colour of the invoice",
+      "Where goods or services are consumed"
+    ]
+  },
+  {
+    "id": 13,
+    "level": 2,
+    "topic": "Introduction to GST",
+    "difficulty": "Basic",
+    "question": "GST Council recommendations may relate to:",
+    "options": [
+      "Tax rates and exemptions",
+      "Railway timetables",
+      "School examination results",
+      "Driving test routes"
+    ]
+  },
+  {
+    "id": 14,
+    "level": 2,
+    "topic": "Core Concepts and Structure of GST",
+    "difficulty": "Basic",
+    "question": "Which of the following is considered the taxable event under GST?",
+    "options": [
+      "Receipt of Payment",
+      "Supply of Goods or Services",
+      "Filing of Return",
+      "Agreement signing"
+    ]
+  },
+  {
+    "id": 15,
+    "level": 2,
+    "topic": "Core Concepts and Structure of GST",
+    "difficulty": "Basic",
+    "question": "Goods under GST are defined as:",
+    "options": [
+      "All movable and immovable property",
+      "All movable property except money and securities",
+      "Only tangible products",
+      "Only raw materials"
+    ]
+  },
+  {
+    "id": 16,
+    "level": 2,
+    "topic": "Core Concepts and Structure of GST",
+    "difficulty": "Basic",
+    "question": "The tax applicable on inter-state supplies is called:",
+    "options": [
+      "CGST",
+      "SGST",
+      "UTGST",
+      "IGST"
+    ]
+  },
+  {
+    "id": 17,
+    "level": 2,
+    "topic": "Core Concepts and Structure of GST",
+    "difficulty": "Basic",
+    "question": "Who levies CGST?",
+    "options": [
+      "State Government",
+      "Central Government",
+      "Local Authorities",
+      "GST Council"
+    ]
+  },
+  {
+    "id": 18,
+    "level": 2,
+    "topic": "Core Concepts and Structure of GST",
+    "difficulty": "Intermediate",
+    "question": "The GST Council is constituted under which article of the Constitution?",
+    "options": [
+      "Article 246",
+      "Article 279A",
+      "Article 265",
+      "Article 372"
+    ]
+  },
+  {
+    "id": 19,
+    "level": 2,
+    "topic": "Core Concepts and Structure of GST",
+    "difficulty": "Basic",
+    "question": "A “taxable person” under GST means:",
+    "options": [
+      "Any person registered under GST or liable to be registered",
+      "Only companies",
+      "Only individuals with turnover above Rs. 1 crore",
+      "Only exporters"
+    ]
+  },
+  {
+    "id": 20,
+    "level": 2,
+    "topic": "Core Concepts and Structure of GST",
+    "difficulty": "Basic",
+    "question": "UTGST is applicable in:",
+    "options": [
+      "States with no GST law",
+      "Union Territories having legislature",
+      "Union Territories without legislature",
+      "All Union Territories"
+    ]
+  },
+  {
+    "id": 21,
+    "level": 3,
+    "topic": "Core Concepts and Structure of GST",
+    "difficulty": "Basic",
+    "question": "Input tax credit under GST can be used to offset:",
+    "options": [
+      "CGST only",
+      "SGST only",
+      "Both CGST and SGST",
+      "CGST, SGST, and IGST"
+    ]
+  },
+  {
+    "id": 22,
+    "level": 3,
+    "topic": "Core Concepts and Structure of GST",
+    "difficulty": "Basic",
+    "question": "The GST Network (GSTN) is:",
+    "options": [
+      "A government-owned enterprise providing IT infrastructure for GST",
+      "A tax collection agency",
+      "A financial institutional body",
+      "A private company managing GST returns"
+    ]
+  },
+  {
+    "id": 23,
+    "level": 3,
+    "topic": "Core Concepts and Structure of GST",
+    "difficulty": "Intermediate",
+    "question": "Which tax combination generally applies to an intra-State supply in a State?",
+    "options": [
+      "CGST and SGST",
+      "IGST only",
+      "Income tax and CGST",
+      "Customs duty only"
+    ]
+  },
+  {
+    "id": 24,
+    "level": 3,
+    "topic": "Core Concepts and Structure of GST",
+    "difficulty": "Basic",
+    "question": "Which tax generally applies to imports under GST?",
+    "options": [
+      "IGST",
+      "SGST only",
+      "Income tax",
+      "Professional tax only"
+    ]
+  },
+  {
+    "id": 25,
+    "level": 3,
+    "topic": "Core Concepts and Structure of GST",
+    "difficulty": "Intermediate",
+    "question": "Which tax is generally levied by the State on intra-State supplies?",
+    "options": [
+      "Income tax",
+      "IGST",
+      "Customs duty only",
+      "SGST"
+    ]
+  },
+  {
+    "id": 26,
+    "level": 3,
+    "topic": "Core Concepts and Structure of GST",
+    "difficulty": "Intermediate",
+    "question": "For an intra-State supply in a Union Territory without a legislature, the usual combination is:",
+    "options": [
+      "Income tax and UTGST",
+      "IGST only",
+      "SGST and IGST",
+      "CGST and UTGST"
+    ]
+  },
+  {
+    "id": 27,
+    "level": 3,
+    "topic": "Supply under GST",
+    "difficulty": "Intermediate",
+    "question": "Which section of the CGST Act defines the concept of supply under GST?",
+    "options": [
+      "Section 2",
+      "Section 7",
+      "Section 10",
+      "Section 12"
+    ]
+  },
+  {
+    "id": 28,
+    "level": 3,
+    "topic": "Supply under GST",
+    "difficulty": "Advanced",
+    "question": "Which of the following is NOT included under supply as per GST?",
+    "options": [
+      "Barter",
+      "Gift exceeding Rs 50,000 from employer to employee",
+      "Rental",
+      "Lease"
+    ]
+  },
+  {
+    "id": 29,
+    "level": 3,
+    "topic": "Supply under GST",
+    "difficulty": "Basic",
+    "question": "A composite supply is:",
+    "options": [
+      "Two or more supplies bundled naturally with one principal supply",
+      "Two or more supplies sold for a single price but not naturally bundled",
+      "A single supply of goods or services",
+      "Supply without consideration"
+    ]
+  },
+  {
+    "id": 30,
+    "level": 3,
+    "topic": "Supply under GST",
+    "difficulty": "Intermediate",
+    "question": "Which type of supply is taxed at the highest rate of tax applicable on its components?",
+    "options": [
+      "Composite supply",
+      "Mixed supply",
+      "Intra-state supply",
+      "Inter-state supply"
+    ]
+  },
+  {
+    "id": 31,
+    "level": 4,
+    "topic": "Supply under GST",
+    "difficulty": "Basic",
+    "question": "For continuous supply of goods, invoicing is typically done:",
+    "options": [
+      "Only once after the entire supply is completed",
+      "On a regular or periodic basis",
+      "When goods are dispatched",
+      "Not required"
+    ]
+  },
+  {
+    "id": 32,
+    "level": 4,
+    "topic": "Supply under GST",
+    "difficulty": "Advanced",
+    "question": "Time of supply is the:",
+    "options": [
+      "Date when payment is received or invoice is issued, whichever is earlier",
+      "Date when goods are packed",
+      "Date when return is filed",
+      "Date when goods are manufactured"
+    ]
+  },
+  {
+    "id": 33,
+    "level": 4,
+    "topic": "Supply under GST",
+    "difficulty": "Basic",
+    "question": "Place of supply of goods is generally the:",
+    "options": [
+      "Location of supplier",
+      "Location of recipient",
+      "Location where goods are delivered or made available",
+      "Location of transporter"
+    ]
+  },
+  {
+    "id": 34,
+    "level": 4,
+    "topic": "Supply under GST",
+    "difficulty": "Advanced",
+    "question": "Goods sent on approval basis are:",
+    "options": [
+      "Taxable immediately on dispatch",
+      "Taxable only when accepted by recipient",
+      "Not taxable",
+      "Always exempt"
+    ]
+  },
+  {
+    "id": 35,
+    "level": 4,
+    "topic": "Supply under GST",
+    "difficulty": "Basic",
+    "question": "Which schedule helps classify a supply as goods or services?",
+    "options": [
+      "Schedule I",
+      "Schedule II",
+      "Schedule IV",
+      "Schedule V"
+    ]
+  },
+  {
+    "id": 36,
+    "level": 4,
+    "topic": "Supply under GST",
+    "difficulty": "Intermediate",
+    "question": "The term ‘supply’ may include sale, transfer, exchange, barter or:",
+    "options": [
+      "Lease",
+      "Voting",
+      "Marriage",
+      "Taking an examination"
+    ]
+  },
+  {
+    "id": 37,
+    "level": 4,
+    "topic": "Supply under GST",
+    "difficulty": "Basic",
+    "question": "Which of the following can be a form of supply under GST?",
+    "options": [
+      "Marriage",
+      "Voting",
+      "Barter",
+      "Taking an examination"
+    ]
+  },
+  {
+    "id": 38,
+    "level": 4,
+    "topic": "Registration under GST",
+    "difficulty": "Intermediate",
+    "question": "Under which section of the CGST Act is registration mandatory based on aggregate turnover?",
+    "options": [
+      "Section 10",
+      "Section 22",
+      "Section 24",
+      "Section 27"
+    ]
+  },
+  {
+    "id": 39,
+    "level": 4,
+    "topic": "Registration under GST",
+    "difficulty": "Advanced",
+    "question": "The general threshold limit for GST registration in non-special category states for suppliers of goods and services is:",
+    "options": [
+      "INR 10 Lakhs",
+      "INR 20 Lakhs",
+      "INR 40 Lakhs",
+      "INR 50 Lakhs"
+    ]
+  },
+  {
+    "id": 40,
+    "level": 4,
+    "topic": "Registration under GST",
+    "difficulty": "Intermediate",
+    "question": "Which of the following must obtain GST registration irrespective of turnover?",
+    "options": [
+      "Casual taxable person",
+      "Agriculturist supplying produce",
+      "Person below threshold limit engaged in exempt supply",
+      "Farmers producing crops"
+    ]
+  },
+  {
+    "id": 41,
+    "level": 5,
+    "topic": "Registration under GST",
+    "difficulty": "Basic",
+    "question": "Which document is NOT required for GST registration?",
+    "options": [
+      "PAN card of the business",
+      "Proof of business address",
+      "Aadhar Card of promoters (if applicable)",
+      "Income Tax Return for last 3 years"
+    ]
+  },
+  {
+    "id": 42,
+    "level": 5,
+    "topic": "Registration under GST",
+    "difficulty": "Intermediate",
+    "question": "What is the Unique Identification Number issued upon GST registration called?",
+    "options": [
+      "PAN Number",
+      "GSTIN",
+      "TAN",
+      "CIN"
+    ]
+  },
+  {
+    "id": 43,
+    "level": 5,
+    "topic": "Registration under GST",
+    "difficulty": "Intermediate",
+    "question": "What is the process to amend the core fields of a GST registration?",
+    "options": [
+      "Apply physically at tax office",
+      "File online amendment application with documents and verification",
+      "Amend mentally by taxpayer without filing",
+      "Wait for tax officer to update details automatically"
+    ]
+  },
+  {
+    "id": 44,
+    "level": 5,
+    "topic": "Registration under GST",
+    "difficulty": "Basic",
+    "question": "Registration cancellation can be initiated by:",
+    "options": [
+      "Taxpayer voluntarily",
+      "Proper officer suo-motu",
+      "Both a and b",
+      "None of the above"
+    ]
+  },
+  {
+    "id": 45,
+    "level": 5,
+    "topic": "Registration under GST",
+    "difficulty": "Advanced",
+    "question": "If a GST registration is cancelled, a registered person must:",
+    "options": [
+      "Stop business immediately",
+      "No longer pay taxes",
+      "Pay output tax on stock held or reverse input tax credit",
+      "Continue with same registration number"
+    ]
+  },
+  {
+    "id": 46,
+    "level": 5,
+    "topic": "Registration under GST",
+    "difficulty": "Intermediate",
+    "question": "In which form is the GST registration application typically filed?",
+    "options": [
+      "GST REG-01",
+      "GST REG-07",
+      "GST REG-16",
+      "GST REG-19"
+    ]
+  },
+  {
+    "id": 47,
+    "level": 5,
+    "topic": "Registration under GST",
+    "difficulty": "Intermediate",
+    "question": "If there is a change in a business’s PAN or constitution, the taxpayer must:",
+    "options": [
+      "File amendment under existing registration",
+      "Apply for fresh registration",
+      "Wait for automatic update by GSTN",
+      "Cancel registration without new application"
+    ]
+  },
+  {
+    "id": 48,
+    "level": 5,
+    "topic": "Registration under GST",
+    "difficulty": "Basic",
+    "question": "GST registration is generally obtained through:",
+    "options": [
+      "The GST portal",
+      "The passport office",
+      "The local police station",
+      "The RBI complaints portal"
+    ]
+  },
+  {
+    "id": 49,
+    "level": 5,
+    "topic": "Registration under GST",
+    "difficulty": "Basic",
+    "question": "A GSTIN is associated with a taxpayer’s:",
+    "options": [
+      "GST registration identification",
+      "Driving licence",
+      "Passport number",
+      "Voter ID"
+    ]
+  },
+  {
+    "id": 50,
+    "level": 5,
+    "topic": "Registration under GST",
+    "difficulty": "Basic",
+    "question": "GST registration details should be:",
+    "options": [
+      "Approximate",
+      "Accurate and complete",
+      "Copied from other businesses",
+      "Can be left blank completely"
+    ]
+  },
+  {
+    "id": 51,
+    "level": 6,
+    "topic": "Registration under GST",
+    "difficulty": "Intermediate",
+    "question": "A person applying for GST registration may receive a Temporary Reference Number (TRN) during:",
+    "options": [
+      "The application process",
+      "Income-tax assessment only",
+      "Passport renewal",
+      "E-way bill cancellation only"
+    ]
+  },
+  {
+    "id": 52,
+    "level": 6,
+    "topic": "Registration under GST",
+    "difficulty": "Intermediate",
+    "question": "GST registration is linked to the taxpayer’s business and applicable legal requirements, not to:",
+    "options": [
+      "Applicable turnover criteria",
+      "Business information",
+      "A random unrelated person’s details",
+      "Registration rules"
+    ]
+  },
+  {
+    "id": 53,
+    "level": 6,
+    "topic": "Charging and Payment of GST",
+    "difficulty": "Intermediate",
+    "question": "Under which section of the CGST Act is the levy and collection of GST prescribed?",
+    "options": [
+      "Section 5",
+      "Section 9",
+      "Section 12",
+      "Section 15"
+    ]
+  },
+  {
+    "id": 54,
+    "level": 6,
+    "topic": "Charging and Payment of GST",
+    "difficulty": "Intermediate",
+    "question": "Which scheme under GST allows small taxpayers to pay tax at a fixed rate on turnover?",
+    "options": [
+      "Regular Scheme",
+      "Composition Scheme",
+      "Reverse Charge Scheme",
+      "Exemption Scheme"
+    ]
+  },
+  {
+    "id": 55,
+    "level": 6,
+    "topic": "Charging and Payment of GST",
+    "difficulty": "Basic",
+    "question": "GST is not levied on which of the following?",
+    "options": [
+      "Fresh fruits",
+      "Alcoholic liquor for human consumption",
+      "Transportation services",
+      "Restaurant services"
+    ]
+  },
+  {
+    "id": 56,
+    "level": 6,
+    "topic": "Charging and Payment of GST",
+    "difficulty": "Basic",
+    "question": "Under the reverse charge mechanism, who is liable to pay tax?",
+    "options": [
+      "Supplier",
+      "Recipient",
+      "Both supplier and recipient",
+      "Neither"
+    ]
+  },
+  {
+    "id": 57,
+    "level": 6,
+    "topic": "Charging and Payment of GST",
+    "difficulty": "Intermediate",
+    "question": "What is the tax rate applicable under the Composition Scheme for restaurant services not supplying alcohol?",
+    "options": [
+      "1%",
+      "3%",
+      "5%",
+      "6%"
+    ]
+  },
+  {
+    "id": 58,
+    "level": 6,
+    "topic": "Charging and Payment of GST",
+    "difficulty": "Basic",
+    "question": "Which Council recommends GST rates and exemptions in India?",
+    "options": [
+      "Finance Commission",
+      "Central Board of Direct Taxes",
+      "GST Council",
+      "Reserve Bank of India"
+    ]
+  },
+  {
+    "id": 59,
+    "level": 6,
+    "topic": "Charging and Payment of GST",
+    "difficulty": "Intermediate",
+    "question": "What is the general basis for valuation of taxable supply under GST?",
+    "options": [
+      "Cost Price",
+      "Market Price",
+      "Transaction Value (consideration paid or payable)",
+      "Wholesale Price"
+    ]
+  },
+  {
+    "id": 60,
+    "level": 6,
+    "topic": "Charging and Payment of GST",
+    "difficulty": "Basic",
+    "question": "Which of the following is NOT exempt under GST?",
+    "options": [
+      "Educational services",
+      "Fresh milk",
+      "Luxury cars",
+      "Healthcare services"
+    ]
+  },
+  {
+    "id": 61,
+    "level": 7,
+    "topic": "Charging and Payment of GST",
+    "difficulty": "Intermediate",
+    "question": "Who has to pay GST on supplies made through an e-commerce operator under notification?",
+    "options": [
+      "Supplier",
+      "E-commerce operator",
+      "Recipient",
+      "Government"
+    ]
+  },
+  {
+    "id": 62,
+    "level": 7,
+    "topic": "Charging and Payment of GST",
+    "difficulty": "Basic",
+    "question": "What type of supplies are taxed under Reverse Charge Mechanism?",
+    "options": [
+      "All supplies",
+      "Only interstate supplies",
+      "Certain notified supplies specified by government",
+      "Supplies above INR 1 crore"
+    ]
+  },
+  {
+    "id": 63,
+    "level": 7,
+    "topic": "Input Tax Credit & Documentation",
+    "difficulty": "Basic",
+    "question": "What is the main purpose of Input Tax Credit (ITC) under GST?",
+    "options": [
+      "To increase tax liability",
+      "To claim credit for tax paid on inputs against output tax liability",
+      "To reduce GST registration fees",
+      "To avoid tax payment"
+    ]
+  },
+  {
+    "id": 64,
+    "level": 7,
+    "topic": "Input Tax Credit & Documentation",
+    "difficulty": "Intermediate",
+    "question": "Which section of the CGST Act outlines the conditions for availing ITC?",
+    "options": [
+      "Section 10",
+      "Section 16",
+      "Section 22",
+      "Section 50"
+    ]
+  },
+  {
+    "id": 65,
+    "level": 7,
+    "topic": "Input Tax Credit & Documentation",
+    "difficulty": "Basic",
+    "question": "Who is an Input Service Distributor (ISD)?",
+    "options": [
+      "Supplier of goods",
+      "Office that distributes ITC for input services to units with the same PAN",
+      "GST officer",
+      "GST Council member"
+    ]
+  },
+  {
+    "id": 66,
+    "level": 7,
+    "topic": "Input Tax Credit & Documentation",
+    "difficulty": "Advanced",
+    "question": "What is the order of utilization of Input Tax Credit for payment of taxes?",
+    "options": [
+      "CGST, SGST, IGST",
+      "IGST, CGST, SGST",
+      "SGST, CGST, IGST",
+      "IGST only"
+    ]
+  },
+  {
+    "id": 67,
+    "level": 7,
+    "topic": "Input Tax Credit & Documentation",
+    "difficulty": "Basic",
+    "question": "Input Tax Credit cannot be claimed on which of the following?",
+    "options": [
+      "Motor vehicles for personal use",
+      "Raw materials used in manufacturing",
+      "Capital goods exclusively used for business",
+      "Office stationary"
+    ]
+  },
+  {
+    "id": 68,
+    "level": 7,
+    "topic": "Input Tax Credit & Documentation",
+    "difficulty": "Advanced",
+    "question": "To claim ITC, which documents must a registered person possess?",
+    "options": [
+      "Tax invoice, debit note, credit note, receipt voucher, or e-way bill",
+      "PAN card and Aadhar card only",
+      "Purchase order",
+      "Bank statement"
+    ]
+  },
+  {
+    "id": 69,
+    "level": 7,
+    "topic": "Input Tax Credit & Documentation",
+    "difficulty": "Advanced",
+    "question": "What happens if the recipient fails to pay the supplier within 180 days after availing ITC?",
+    "options": [
+      "Recipient need not do anything",
+      "The ITC amount must be reversed along with interest",
+      "No penalty applies",
+      "Supplier pays the penalty"
+    ]
+  },
+  {
+    "id": 70,
+    "level": 7,
+    "topic": "Input Tax Credit & Documentation",
+    "difficulty": "Intermediate",
+    "question": "Can ITC be availed on goods held in stock before registering under GST?",
+    "options": [
+      "Yes, if registered within 30 days of becoming liable",
+      "No, ITC can’t be claimed before registration",
+      "Yes, only on capital goods",
+      "No, ITC is blocked on stock"
+    ]
+  },
+  {
+    "id": 71,
+    "level": 8,
+    "topic": "Input Tax Credit & Documentation",
+    "difficulty": "Intermediate",
+    "question": "Which one is NOT a mandatory field in a tax invoice for ITC claim?",
+    "options": [
+      "GSTIN of supplier and recipient",
+      "Signature or digital signature of supplier",
+      "Colour of goods supplied",
+      "Place of supply in case of inter-state supply"
+    ]
+  },
+  {
+    "id": 72,
+    "level": 8,
+    "topic": "Input Tax Credit & Documentation",
+    "difficulty": "Basic",
+    "question": "What is the consequence of availing ITC fraudulently?",
+    "options": [
+      "ITC will not be affected",
+      "ITC will be denied and interest and penalty may apply",
+      "Only penalty applies",
+      "Only interest applies"
+    ]
+  },
+  {
+    "id": 73,
+    "level": 8,
+    "topic": "Input Tax Credit & Documentation",
+    "difficulty": "Basic",
+    "question": "Which of these is a common GST document?",
+    "options": [
+      "Driving licence",
+      "Passport",
+      "Tax Invoice",
+      "School report card"
+    ]
+  },
+  {
+    "id": 74,
+    "level": 8,
+    "topic": "Input Tax Credit & Documentation",
+    "difficulty": "Basic",
+    "question": "The e-way bill system is associated with:",
+    "options": [
+      "Employee attendance",
+      "Appointment of directors",
+      "Movement of goods",
+      "Income-tax refunds only"
+    ]
+  },
+  {
+    "id": 75,
+    "level": 8,
+    "topic": "Input Tax Credit & Documentation",
+    "difficulty": "Basic",
+    "question": "Input tax credit is generally used to set off eligible:",
+    "options": [
+      "Past untaxed incomes",
+      "GST liability",
+      "Share capital",
+      "Bank interest rate"
+    ]
+  },
+  {
+    "id": 76,
+    "level": 8,
+    "topic": "Input Tax Credit & Documentation",
+    "difficulty": "Basic",
+    "question": "A tax invoice records details of a:",
+    "options": [
+      "Discount allowed to vendors",
+      "Supply and applicable tax",
+      "Both A and B",
+      "None of the above"
+    ]
+  },
+  {
+    "id": 77,
+    "level": 8,
+    "topic": "E-Filing and Online Payment Fundamentals",
+    "difficulty": "Intermediate",
+    "question": "What is the GST portal official website for filing returns and payments?",
+    "options": [
+      "gstonline.com",
+      "gst.gov.in",
+      "indian.gov.in",
+      "incometax.gov.in"
+    ]
+  },
+  {
+    "id": 78,
+    "level": 8,
+    "topic": "E-Filing and Online Payment Fundamentals",
+    "difficulty": "Intermediate",
+    "question": "Which GST return summary form is filed monthly or quarterly by most taxpayers?",
+    "options": [
+      "GSTR-1",
+      "GSTR-2A",
+      "GSTR-3B",
+      "GSTR-9"
+    ]
+  },
+  {
+    "id": 79,
+    "level": 8,
+    "topic": "E-Filing and Online Payment Fundamentals",
+    "difficulty": "Basic",
+    "question": "What does the Electronic Credit Ledger in the GST portal show?",
+    "options": [
+      "Tax liabilities",
+      "Input tax credit available",
+      "Cash deposits only",
+      "Penalties and fees"
+    ]
+  },
+  {
+    "id": 80,
+    "level": 8,
+    "topic": "E-Filing and Online Payment Fundamentals",
+    "difficulty": "Basic",
+    "question": "Tax payments on the GST portal can be made by:",
+    "options": [
+      "Online challan generation",
+      "Offline payment methods",
+      "Both a and b",
+      "Only through cheque"
+    ]
+  },
+  {
+    "id": 81,
+    "level": 9,
+    "topic": "E-Filing and Online Payment Fundamentals",
+    "difficulty": "Basic",
+    "question": "The QRMP scheme allows certain small taxpayers to:",
+    "options": [
+      "File monthly returns and pay quarterly",
+      "File quarterly returns and pay monthly",
+      "Skip filing returns",
+      "File annual returns only"
+    ]
+  },
+  {
+    "id": 82,
+    "level": 9,
+    "topic": "E-Filing and Online Payment Fundamentals",
+    "difficulty": "Intermediate",
+    "question": "Which GST return is filed annually by taxpayers with turnover above Rs 2 crore?",
+    "options": [
+      "GSTR-1",
+      "GSTR-3B",
+      "GSTR-9",
+      "GSTR-4"
+    ]
+  },
+  {
+    "id": 83,
+    "level": 9,
+    "topic": "E-Filing and Online Payment Fundamentals",
+    "difficulty": "Advanced",
+    "question": "What is the purpose of the GSTR-9C form?",
+    "options": [
+      "Monthly summary return",
+      "Composition scheme return",
+      "Annual reconciliation statement audited by a CA",
+      "Return for casual taxpayers"
+    ]
+  },
+  {
+    "id": 84,
+    "level": 9,
+    "topic": "E-Filing and Online Payment Fundamentals",
+    "difficulty": "Intermediate",
+    "question": "Which of the following is NOT a type of ledger available in the GST portal?",
+    "options": [
+      "Liability ledger",
+      "Credit ledger",
+      "Cash ledger",
+      "Income ledger"
+    ]
+  },
+  {
+    "id": 85,
+    "level": 9,
+    "topic": "E-Filing and Online Payment Fundamentals",
+    "difficulty": "Intermediate",
+    "question": "What feature does the GST portal provide for searching taxpayer details?",
+    "options": [
+      "Search by GSTIN or PAN",
+      "Search by Aadhaar number",
+      "Search by address alone",
+      "Search by bank account number"
+    ]
+  },
+  {
+    "id": 86,
+    "level": 9,
+    "topic": "E-Filing and Online Payment Fundamentals",
+    "difficulty": "Intermediate",
+    "question": "Which of the following supports taxpayers in resolving GST portal related issues?",
+    "options": [
+      "Help guides and FAQs",
+      "User manuals and videos",
+      "Grievance redressal portal",
+      "All of the above"
+    ]
+  },
+  {
+    "id": 87,
+    "level": 9,
+    "topic": "E-Filing and Online Payment Fundamentals",
+    "difficulty": "Basic",
+    "question": "Timely filing and payment help support:",
+    "options": [
+      "Automatic exemption from all taxes",
+      "GST Compliance",
+      "Cancellation of every invoice",
+      "Replacement of accounting records"
+    ]
+  },
+  {
+    "id": 88,
+    "level": 9,
+    "topic": "E-Filing and Online Payment Fundamentals",
+    "difficulty": "Basic",
+    "question": "The GST portal supports:",
+    "options": [
+      "Online Income tax return filing",
+      "Generation of PAN",
+      "Payment of TDS",
+      "None of the above"
+    ]
+  },
+  {
+    "id": 89,
+    "level": 9,
+    "topic": "E-Filing and Online Payment Fundamentals",
+    "difficulty": "Basic",
+    "question": "An e-invoice is part of GST’s:",
+    "options": [
+      "Income tax payment system",
+      "Employee leave register",
+      "Bank locker system",
+      "Digital compliance system"
+    ]
+  },
+  {
+    "id": 90,
+    "level": 9,
+    "topic": "Practical Aspect for GST Return Filing",
+    "difficulty": "Basic",
+    "question": "What is the first step in the GST portal registration process?",
+    "options": [
+      "Enter PAN and Aadhaar",
+      "Generate Temporary Reference Number (TRN)",
+      "File the first return",
+      "Make GST payment"
+    ]
+  },
+  {
+    "id": 91,
+    "level": 10,
+    "topic": "Practical Aspect for GST Return Filing",
+    "difficulty": "Basic",
+    "question": "Which return captures detailed invoice-wise outward supplies?",
+    "options": [
+      "GSTR-1",
+      "GSTR-3B",
+      "GSTR-4",
+      "GSTR-9"
+    ]
+  },
+  {
+    "id": 92,
+    "level": 10,
+    "topic": "Practical Aspect for GST Return Filing",
+    "difficulty": "Basic",
+    "question": "What kind of data is auto-populated in GSTR-1 from e-invoicing?",
+    "options": [
+      "Credit notes only",
+      "B2B invoices",
+      "Cash ledger balance",
+      "Import bills"
+    ]
+  },
+  {
+    "id": 93,
+    "level": 10,
+    "topic": "Practical Aspect for GST Return Filing",
+    "difficulty": "Basic",
+    "question": "For filing GSTR-3B, which statement is true?",
+    "options": [
+      "It captures detailed invoice data",
+      "It is a summary return",
+      "It is filed annually",
+      "It does not include ITC details"
+    ]
+  },
+  {
+    "id": 94,
+    "level": 10,
+    "topic": "Practical Aspect for GST Return Filing",
+    "difficulty": "Advanced",
+    "question": "Which tab in GSTR-1 contains data for supplies made to unregistered persons with invoice value > Rs. 1 lakh?",
+    "options": [
+      "B2B Large Invoices",
+      "B2C Others",
+      "B2C Large Invoices",
+      "Export Invoices"
+    ]
+  },
+  {
+    "id": 95,
+    "level": 10,
+    "topic": "Practical Aspect for GST Return Filing",
+    "difficulty": "Advanced",
+    "question": "Can GSTR-3B be revised after filing?",
+    "options": [
+      "Yes, anytime",
+      "No, it cannot be revised",
+      "Yes, but only once through Reset GSTR-3B if DSC not attached",
+      "Yes, unlimited revisions allowed"
+    ]
+  },
+  {
+    "id": 96,
+    "level": 10,
+    "topic": "Practical Aspect for GST Return Filing",
+    "difficulty": "Intermediate",
+    "question": "What happens if taxpayer faces ‘Error in JSON validation’ while filing GSTR-1?",
+    "options": [
+      "Submit return anyway",
+      "Ignore it",
+      "Check GSTIN and correct invoice details",
+      "Change user login credentials"
+    ]
+  },
+  {
+    "id": 97,
+    "level": 10,
+    "topic": "Practical Aspect for GST Return Filing",
+    "difficulty": "Basic",
+    "question": "What is required to file an amended B2B invoice?",
+    "options": [
+      "New invoice number",
+      "Original invoice number and revised invoice number",
+      "Payment of penalty only",
+      "No approval from tax authority"
+    ]
+  },
+  {
+    "id": 98,
+    "level": 10,
+    "topic": "Practical Aspect for GST Return Filing",
+    "difficulty": "Basic",
+    "question": "How are advances received reported in GSTR-1?",
+    "options": [
+      "Under credit notes",
+      "Under Tax Liability Advances Received tab",
+      "Under exempt supplies",
+      "Not reported"
+    ]
+  },
+  {
+    "id": 99,
+    "level": 10,
+    "topic": "Practical Aspect for GST Return Filing",
+    "difficulty": "Intermediate",
+    "question": "What should a taxpayer do in case of OTP expiration during filing?",
+    "options": [
+      "Re-enter old OTP",
+      "Wait for 24 hours",
+      "Regenerate OTP promptly and enter carefully",
+      "Call GST helpline"
+    ]
+  },
+  {
+    "id": 100,
+    "level": 10,
+    "topic": "Practical Aspect for GST Return Filing",
+    "difficulty": "Basic",
+    "question": "Before submitting a GST return, a taxpayer should check:",
+    "options": [
+      "Invoice details and tax figures",
+      "TDS on personal income",
+      "Only the company logo",
+      "All of the above"
+    ]
+  },
+  {
+    "id": 101,
+    "level": 11,
+    "topic": "Practical Aspect for GST Return Filing",
+    "difficulty": "Intermediate",
+    "question": "If an error appears during return validation, the taxpayer should:",
+    "options": [
+      "Check the details and correct the error",
+      "Ignore it permanently",
+      "Delete the GST registration",
+      "Enter random figures"
+    ]
+  },
+  {
+    "id": 102,
+    "level": 11,
+    "topic": "Practical Aspect for GST Return Filing",
+    "difficulty": "Basic",
+    "question": "Reconciliation of invoices and returns helps to:",
+    "options": [
+      "Cancellation of all taxes",
+      "Paying more taxes",
+      "Identify mismatches and improve accuracy",
+      "Remove record-keeping"
+    ]
+  },
+  {
+    "id": 103,
+    "level": 11,
+    "topic": "Practical Aspect for GST Return Filing",
+    "difficulty": "Basic",
+    "question": "Invoice reconciliation compares invoice data with:",
+    "options": [
+      "Income tax returns",
+      "Holiday calendars",
+      "Relevant GST records and returns",
+      "Unrelated bank Datasets"
+    ]
+  },
+  {
+    "id": 104,
+    "level": 11,
+    "topic": "Payment of Tax",
+    "difficulty": "Advanced",
+    "question": "What is the maximum late fee for delay in filing GSTR-1 for a taxpayer with turnover above Rs. 1.5 crore?",
+    "options": [
+      "Rs. 10,000",
+      "Rs. 2,500 per day",
+      "Rs. 5,000",
+      "Rs. 500 per day"
+    ]
+  },
+  {
+    "id": 105,
+    "level": 11,
+    "topic": "Payment of Tax",
+    "difficulty": "Intermediate",
+    "question": "Interest on delayed payment of tax under GST is charged at a maximum rate of:",
+    "options": [
+      "12% per annum",
+      "18% per annum",
+      "24% per annum",
+      "6% per annum"
+    ]
+  },
+  {
+    "id": 106,
+    "level": 11,
+    "topic": "Payment of Tax",
+    "difficulty": "Advanced",
+    "question": "Which ledger is utilized first for payment of tax on the GST portal?",
+    "options": [
+      "Credit ledger",
+      "Liability ledger",
+      "Cash ledger",
+      "Penalty ledger"
+    ]
+  },
+  {
+    "id": 107,
+    "level": 11,
+    "topic": "Payment of Tax",
+    "difficulty": "Basic",
+    "question": "Input Tax Credit (ITC) cannot be used for payment of:",
+    "options": [
+      "CGST",
+      "SGST",
+      "Late fees",
+      "IGST"
+    ]
+  },
+  {
+    "id": 108,
+    "level": 11,
+    "topic": "Payment of Tax",
+    "difficulty": "Intermediate",
+    "question": "The procedure to claim GST refunds is governed by which section of the CGST Act?",
+    "options": [
+      "Section 54",
+      "Section 50",
+      "Section 44",
+      "Section 37"
+    ]
+  },
+  {
+    "id": 109,
+    "level": 11,
+    "topic": "Payment of Tax",
+    "difficulty": "Basic",
+    "question": "A challan on the GST portal is used for:",
+    "options": [
+      "Filing returns",
+      "Payment of dues",
+      "Applying for registration",
+      "Claiming ITC"
+    ]
+  },
+  {
+    "id": 110,
+    "level": 11,
+    "topic": "Payment of Tax",
+    "difficulty": "Basic",
+    "question": "The due date for monthly GST tax payment for most taxpayers is:",
+    "options": [
+      "10th of the next month",
+      "20th of the next month",
+      "25th of the next month",
+      "Last day of the next month"
+    ]
+  },
+  {
+    "id": 111,
+    "level": 12,
+    "topic": "Payment of Tax",
+    "difficulty": "Basic",
+    "question": "Which form is used for filing annual returns under GST?",
+    "options": [
+      "GSTR-1",
+      "GSTR-3B",
+      "GSTR-9",
+      "GSTR-5"
+    ]
+  },
+  {
+    "id": 112,
+    "level": 12,
+    "topic": "Payment of Tax",
+    "difficulty": "Advanced",
+    "question": "Interest on excess ITC wrongly availed is charged at:",
+    "options": [
+      "18% per annum",
+      "15% per annum",
+      "24% per annum",
+      "10% per annum"
+    ]
+  },
+  {
+    "id": 113,
+    "level": 12,
+    "topic": "Payment of Tax",
+    "difficulty": "Basic",
+    "question": "Refund claims under GST must be filed within:",
+    "options": [
+      "1 year from the relevant date",
+      "2 years from the relevant date",
+      "6 months from end of financial year",
+      "Anytime without limit"
+    ]
+  },
+  {
+    "id": 114,
+    "level": 12,
+    "topic": "Payment of Tax",
+    "difficulty": "Intermediate",
+    "question": "GST payment can be made through the online system after generating a:",
+    "options": [
+      "Board resolution in every case",
+      "Annual report",
+      "Challan",
+      "All of the above"
+    ]
+  },
+  {
+    "id": 115,
+    "level": 12,
+    "topic": "Payment of Tax",
+    "difficulty": "Basic",
+    "question": "Payment records should be retained to support:",
+    "options": [
+      "Comfort",
+      "Tax compliance and reconciliation",
+      "Enhance Social media activity",
+      "All of the above"
+    ]
+  },
+  {
+    "id": 116,
+    "level": 12,
+    "topic": "Assessment under GST",
+    "difficulty": "Intermediate",
+    "question": "Which section of the CGST Act covers self-assessment?",
+    "options": [
+      "Section 59",
+      "Section 60",
+      "Section 61",
+      "Section 62"
+    ]
+  },
+  {
+    "id": 117,
+    "level": 12,
+    "topic": "Assessment under GST",
+    "difficulty": "Basic",
+    "question": "What is provisional assessment under GST?",
+    "options": [
+      "Taxpayer files returns without paying tax",
+      "Payment of tax based on estimated value with bond/security",
+      "Scrutiny of tax returns by the officer",
+      "Tax recovery without explanation"
+    ]
+  },
+  {
+    "id": 118,
+    "level": 12,
+    "topic": "Assessment under GST",
+    "difficulty": "Intermediate",
+    "question": "Which assessment type involves the tax officer examining a filed return and seeking clarifications?",
+    "options": [
+      "Self-Assessment",
+      "Provisional Assessment",
+      "Scrutiny of Returns",
+      "Best Judgment"
+    ]
+  },
+  {
+    "id": 119,
+    "level": 12,
+    "topic": "Assessment under GST",
+    "difficulty": "Basic",
+    "question": "Best Judgment Assessment is applied when:",
+    "options": [
+      "Taxpayer files incomplete return",
+      "Taxpayer fails to file return or register",
+      "Taxpayer disputes tax liability",
+      "Tax officer randomly selects cases"
+    ]
+  },
+  {
+    "id": 120,
+    "level": 12,
+    "topic": "Assessment under GST",
+    "difficulty": "Basic",
+    "question": "Summary Assessment under GST means:",
+    "options": [
+      "Taxpayer files detailed returns",
+      "Quick assessment for revenue protection",
+      "Annual reconciliation statement",
+      "Assessment for e-commerce operators"
+    ]
+  },
+  {
+    "id": 121,
+    "level": 13,
+    "topic": "Assessment under GST",
+    "difficulty": "Intermediate",
+    "question": "Under which section can a taxpayer make provisional assessment requests?",
+    "options": [
+      "Section 59",
+      "Section 60",
+      "Section 63",
+      "Section 64"
+    ]
+  },
+  {
+    "id": 122,
+    "level": 13,
+    "topic": "Assessment under GST",
+    "difficulty": "Basic",
+    "question": "What does the scrutiny process primarily ensure?",
+    "options": [
+      "Verification of tax invoices quality",
+      "Correctness and completeness of filed returns",
+      "Tax payment confirmation only",
+      "Penalty imposition"
+    ]
+  },
+  {
+    "id": 123,
+    "level": 13,
+    "topic": "Assessment under GST",
+    "difficulty": "Intermediate",
+    "question": "What is the consequence of non-filing or non-registration under GST?",
+    "options": [
+      "No action taken",
+      "Best judgment assessment determining tax liability",
+      "Automatic refund",
+      "Penalty waived"
+    ]
+  },
+  {
+    "id": 124,
+    "level": 13,
+    "topic": "Assessment under GST",
+    "difficulty": "Advanced",
+    "question": "Which group of taxpayers has special provisions for assessment under GST?",
+    "options": [
+      "Large corporations only",
+      "Small businesses, exporters, and e-commerce operators",
+      "Only unregistered persons",
+      "Overseas entities only"
+    ]
+  },
+  {
+    "id": 125,
+    "level": 13,
+    "topic": "Assessment under GST",
+    "difficulty": "Basic",
+    "question": "Why is digital literacy important under GST assessment?",
+    "options": [
+      "To enable manual record-keeping",
+      "To facilitate timely and accurate compliance",
+      "To avoid using technology",
+      "To evade scrutiny"
+    ]
+  },
+  {
+    "id": 126,
+    "level": 13,
+    "topic": "Assessment under GST",
+    "difficulty": "Basic",
+    "question": "GST assessment is concerned with:",
+    "options": [
+      "Determining tax liability",
+      "Appointing directors",
+      "Issuing passports",
+      "Registering vehicles"
+    ]
+  },
+  {
+    "id": 127,
+    "level": 13,
+    "topic": "Assessment under GST",
+    "difficulty": "Basic",
+    "question": "Keeping proper records can help during:",
+    "options": [
+      "GST verification or assessment",
+      "A driving test only",
+      "School admission only",
+      "Passport photography"
+    ]
+  }
+]
