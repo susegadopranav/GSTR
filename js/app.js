@@ -1,5 +1,16 @@
 const $=s=>document.querySelector(s), main=$('main'), faces=['🦊','🐼','🐸','🐯','🐨','🐙']
 const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
+const goaBadges = [
+ {id:'First Blood',name:'Borem!',icon:'☀',hint:'Ace the first campaign question'},
+ {id:'Getting Started',name:'Poi & Chai',icon:'🥖',hint:'Finish Level 1'},
+ {id:'Sharpshooter',name:'Bebinca Boss',icon:'🍰',hint:'Perfect full level'},
+ {id:'Unstoppable',name:'Feni Fire',icon:'🔥',hint:'10 in a row in campaign'},
+ {id:'Halfway Hero',name:'Halfway to Anjuna',icon:'🏖️',hint:'Finish half the questions'},
+ {id:'Comeback King',name:'Vindaloo Comeback',icon:'🌶️',hint:'Recover 10 different mistakes'},
+ {id:'The Scholar',name:'Susegad Scholar',icon:'🥥',hint:'Finish the campaign'},
+ {id:'Final Boss Slayer',name:'Urrak Patrao',icon:'🏆',hint:'Score 90% on Final Boss'}
+]
+const badgeName=id=>goaBadges.find(b=>b.id===id)?.name||id
 let db,bank=[],player,face=0,room,timer,toastTimer,busy=false,screen=0
 const pct=(a,b)=>b?Math.round(100*a/b)+'%':'0%', sum=list=>list.reduce((v,e)=>v+e.xp,0)
 const ranked=()=>player.events.filter(e=>e.ranked)
@@ -9,7 +20,7 @@ function show(html){
  if(room){db.removeChannel(room);room=null}
  main.innerHTML=html;main.focus();window.scrollTo(0,0)
 }
-for(let key of ['light','still','sound']){
+for(let key of ['dusk','still','sound']){
  let input=$('#'+key)
  input.checked=localStorage[key]==='1'||(key==='still'&&!localStorage[key]&&matchMedia('(prefers-reduced-motion: reduce)').matches)
  input.onchange=()=>{localStorage[key]=+input.checked;document.body.classList.toggle(key,input.checked)}
@@ -33,11 +44,11 @@ async function play(action,payload={}){
  if(error)throw error
  return data
 }
-function home(){player?hub():welcome()}
+function home(){player?choose(0):welcome()}
 function welcome(){
- show(`<div class="landing"><section class="intro"><div class="tag">GST E-FILING • INDIA</div><h1>Level up<br>your <em>GST.</em></h1><p>Master 127 questions, build your streak and climb the rankings with friends.</p>
- <div class="art" aria-hidden="true"><div class="orbit"></div><div class="tile"><b>ϟ</b></div><strong>✦</strong><strong>✦</strong><strong>✧</strong></div></section>
- <form class="card" onsubmit="join(event)"><small>PLAYER SETUP</small><h2>Choose your player</h2>
+ show(`<div class="landing"><section class="intro"><div class="tag">CMA FINAL &nbsp; / &nbsp; 8 PAPERS</div><h1>the susegad<br><em>study.</em></h1><p>A little sunshine, a little study. Pick a paper, take ten questions at a time and compete with friends.</p>
+ <div class="goa-line" aria-hidden="true"><span>☀</span><span>~ ~ ~</span><span>GOA</span></div></section>
+ <form class="card" onsubmit="join(event)"><small>PLAYER SETUP</small><h2>Borem! Choose your player</h2>
  <label for="nickname">Display name</label><input id="nickname" required maxlength="24" placeholder="Enter a name" autocomplete="nickname">
  <label>Pick an avatar</label><div class="faces">${faces.map((f,i)=>`<button type="button" aria-pressed="${face===i}" onclick="pick(${i})">${f}</button>`).join('')}</div>
  <button class="primary">Start new game &nbsp; →</button><button type="button" onclick="resume()">Resume game</button>
@@ -56,17 +67,18 @@ function join(e){
  task(async()=>{
  if(await ensure() && await play('state')){if(!confirm('Starting over removes access to the current anonymous player on this browser. Cancel to keep it.'))return;let {error}=await db.auth.signOut({scope:'local'});if(error)throw error;player=null}
  if(!await ensure()){let {error}=await db.auth.signInAnonymously();if(error)throw error}
- player=await play('state')||await play('join',{name,face});hub()
+ paper=0;bank=all;player=await play('state')||await play('join',{name,face});hub()
  })
 }
 function resume(){task(async()=>{
- if(await ensure())player=await play('state')
+ paper=0;bank=all;if(await ensure())player=await play('state')
  if(player)hub();else notify('No saved player in this browser yet.')
 })}
 function hub(){
+ if(!paper)return subjects()
  let list=ranked(),n=list.length,levels=Math.ceil(bank.length/10),current=Math.min(levels,1+Math.floor(n/10)),done=n===bank.length
- let saved=player.runs.find(r=>r.mode!=='Campaign'&&r.pos<r.ids.length)
- show(`<div class="row"><h2>${faces[player.face]} ${esc(player.name)}</h2><button onclick="dashboard()">My stats ↗</button></div>
+ let saved=player.runs.find(r=>r.paper===paper&&r.mode!=='Campaign'&&r.pos<r.ids.length)
+ show(`<button onclick="choose(0)">← Subjects</button><h2>Paper ${label(paper)} · ${esc(title(paper))}</h2><div class="row"><h2>${faces[player.face]} ${esc(player.name)}</h2><button onclick="dashboard()">My stats ↗</button></div>
  <section class="card banner"><small>CAMPAIGN &nbsp; / &nbsp; ${sum(list)} XP</small><h2>${done?'Campaign complete':'Level '+current+' · '+esc(bank[n].topic)}</h2><progress max="${bank.length}" value="${n}"></progress><p>${n} of ${bank.length} questions • ${pct(n,bank.length)} complete</p>
  <button class="primary" onclick="${done?"start('Final Boss')":"start('Campaign',"+current+")"}">${done?'Challenge the Final Boss':n?'Resume campaign →':'Play Level 1 →'}</button></section>
  <h3>Training</h3><div class="grid">${['Mistake Vault','Quick Practice','Final Boss'].map((m,i)=>`<button ${i===2&&!done?'disabled':''} onclick="start('${m}')">${m}<small>${[vault().length+' to revisit','10 random questions',done?'30 questions':'Finish campaign to unlock'][i]}</small></button>`).join('')}</div>
@@ -77,10 +89,34 @@ function hub(){
 }
 window.addEventListener('load',async()=>{
  try{
- let res=await fetch('data/questions.json');bank=await res.json()
+ let res=await fetch('data/questions.json');all=bank=await res.json();papers=[...new Set(all.map(q=>q.paper))];byId=Object.fromEntries(all.map(q=>[q.id,q]))
  if(PROJECT_URL&&PUBLIC_KEY)db=supabase.createClient(PROJECT_URL,PUBLIC_KEY)
  if(db&&await ensure())player=await play('state')
- home()
+ player?hub():welcome()
  }catch(e){welcome();notify('Setup or connection error. '+e.message)}
 })
 
+let paper=0,all=[],papers=[],byId={}
+const label=p=>p===20?'20A':String(p)
+const title=p=>all.find(q=>q.paper===p)?.subject||'All subjects'
+function choose(p){
+ task(async()=>{
+ const next=await play('state',{paper:p})
+ paper=p;player=next;bank=p?all.filter(q=>q.paper===p):all
+ hub()
+ })
+}
+function subjects(){
+ let stats=player.overview||[],n=stats.reduce((s,x)=>s+x.attempts,0),xp=stats.reduce((s,x)=>s+x.xp,0)
+ let saved=player.runs.find(r=>r.paper===0&&r.pos<r.ids.length)
+ show(`<div class="row"><b>${faces[player.face]} &nbsp; ${esc(player.name)}</b><button onclick="welcome()">Player screen</button></div>
+ <div class="shelf"><small>CMA FINAL &nbsp; / &nbsp; ${xp.toLocaleString()} XP</small><h1>Pick your <em>paper.</em></h1>
+ <p>${n} of ${all.length.toLocaleString()} cards complete · ${pct(n,all.length)} overall</p>
+ <progress max="${all.length}" value="${n}"></progress></div>
+ <div class="books">${papers.map((p,i)=>{
+ const a=stats.find(x=>x.paper===p)||{attempts:0,xp:0},total=all.filter(q=>q.paper===p).length
+ return `<button class="book" onclick="choose(${p})" style="--accent:${['#007d78','#a64a32','#397140','#a36508'][i%4]}"><small>PAPER ${label(p)} <span>↗</span></small><h3>${esc(title(p))}</h3><div>${Math.ceil(total/10)} levels · ${a.attempts}/${total} complete</div><progress max="${total}" value="${a.attempts}"></progress>${a.xp} XP · ${a.scored?pct(a.hits,a.scored)+' accuracy':'Start studying'}</button>`
+ }).join('')}</div>
+ <h3>Across all subjects</h3><div class="grid"><button onclick="start('Mixed Practice')">Mixed Practice<small>10 unlocked questions</small></button><button ${n===all.length?'':'disabled'} onclick="start('Ultimate Boss')">Ultimate Boss<small>${n===all.length?'30 questions':'Complete all 8 subjects'}</small></button><button onclick="leader()">Global rankings ↗</button></div>
+ ${saved?`<button onclick="round(player.runs.find(r=>r.id==='${saved.id}'))">Resume ${saved.mode}</button>`:''}`)
+}
